@@ -1,0 +1,256 @@
+
+    /* Google Fonts */
+
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+    /* Default Reset */
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    /* Body Styling */
+
+    body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 60px;
+        padding: 40px 20px;
+
+        background: linear-gradient(
+            135deg,
+            #e8f0fe,
+            #ffffff,
+            #fce8e6,
+            #e6f4ea
+        );
+
+        background-size: 300% 300%;
+        animation: backgroundAnimation 12s ease infinite;
+    }
+
+    /* Heading Styling */
+
+    h1 {
+        max-width: 900px;
+        text-align: center;
+        font-size: clamp(28px, 4vw, 52px);
+        font-weight: 800;
+        line-height: 1.4;
+
+        background: linear-gradient(
+            90deg,
+            #4285f4,
+            #ea4335,
+            #fbbc05,
+            #34a853,
+            #4285f4
+        );
+
+        background-size: 200%;
+
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+
+        animation:
+            textAnimation 6s linear infinite,
+            fadeDown 1s ease;
+    }
+
+    /* Heading Underline */
+
+    h1::after {
+        content: "";
+        display: block;
+        width: 180px;
+        height: 5px;
+        margin: 20px auto 0;
+        border-radius: 20px;
+
+        background: linear-gradient(
+            90deg,
+            #4285f4 25%,
+            #ea4335 25% 50%,
+            #fbbc05 50% 75%,
+            #34a853 75%
+        );
+    }
+
+    /* Anchor Tag Styling */
+
+    a {
+        display: inline-block;
+        text-decoration: none;
+        border-radius: 25px;
+        max-width: 100%;
+        animation:
+            fadeUp 1.2s ease,
+            floating 4s ease-in-out 1.2s infinite;
+    }
+
+    /* Image Styling */
+
+    img {
+        display: block;
+        width: auto;
+        height: 300px;
+        max-width: 100%;
+        object-fit: contain;
+        background-color: white;
+        padding: 20px;
+        border-radius: 25px;
+        border: 3px solid transparent;
+        cursor: pointer;
+
+        box-shadow:
+            0 10px 30px rgba(0, 0, 0, 0.12),
+            0 20px 60px rgba(66, 133, 244, 0.15);
+
+        transition: all 0.5s ease;
+    }
+
+    /* Image Hover Effect */
+
+    img:hover {
+        transform: scale(1.08) rotate(2deg);
+        border-color: #4285f4;
+
+        box-shadow:
+            -10px -10px 30px rgba(66, 133, 244, 0.35),
+            10px -10px 30px rgba(234, 67, 53, 0.35),
+            -10px 10px 30px rgba(251, 188, 5, 0.35),
+            10px 10px 30px rgba(52, 168, 83, 0.35);
+    }
+
+    /* Image Click Effect */
+
+    img:active {
+        transform: scale(0.95);
+    }
+
+    /* Keyboard Focus */
+
+    a:focus-visible {
+        outline: 3px solid #4285f4;
+        outline-offset: 10px;
+    }
+
+    /* Background Animation */
+
+    @keyframes backgroundAnimation {
+
+        0% {
+            background-position: 0% 50%;
+        }
+
+        50% {
+            background-position: 100% 50%;
+        }
+
+        100% {
+            background-position: 0% 50%;
+        }
+    }
+
+    /* Heading Color Animation */
+
+    @keyframes textAnimation {
+
+        from {
+            background-position: 0% center;
+        }
+
+        to {
+            background-position: 200% center;
+        }
+    }
+
+    /* Floating Image Animation */
+
+    @keyframes floating {
+
+        0%, 100% {
+            transform: translateY(0);
+        }
+
+        50% {
+            transform: translateY(-15px);
+        }
+    }
+
+    /* Heading Entrance Animation */
+
+    @keyframes fadeDown {
+
+        from {
+            opacity: 0;
+            transform: translateY(-60px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Image Entrance Animation */
+
+    @keyframes fadeUp {
+
+        from {
+            opacity: 0;
+            transform: translateY(60px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Mobile Responsive Design */
+
+    @media (max-width: 600px) {
+
+        body {
+            gap: 40px;
+            padding: 25px;
+        }
+
+        h1 {
+            font-size: 26px;
+        }
+
+        h1::after {
+            width: 120px;
+            height: 4px;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            padding: 12px;
+            border-radius: 18px;
+        }
+
+        img:hover {
+            transform: scale(1.03);
+        }
+    }
+
+    /* Accessibility */
+
+    @media (prefers-reduced-motion: reduce) {
+
+        * {
+            animation: none !important;
+            transition: none !important;
+        }
+    }
