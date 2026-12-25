@@ -11,11 +11,14 @@
 </div>
 
 ## Overview
+## 📂 Project Showcase
 
-A collection of web development projects where I write HTML
-independently and use AI-generated CSS and JavaScript to
-explore modern design and interactivity.
-
+| # | Project | Original HTML | AI Enhanced |
+|:--:|---------|:-------------:|:-----------:|
+| 01 | Favourite Websites | [View Code](./01-Favourite-Websites/HTML-Only/) | [View Code](./01-Favourite-Websites/AI-Enhanced/) |
+| 02 | Flipkart Landing Page | [View Code](./02-Flipkart/HTML-Only/) | [View Code](./02-Flipkart/AI-Enhanced/) |
+| 03 | Clickable Google Image | [View Code](./03-Clickable-Google-Image/HTML-Only/) | [View Code](./03-Clickable-Google-Image/AI-Enhanced/) |
+| 06 | Wallpaper Gallery | [View Code](./06-My-Favourite-Wallpapers/HTML-Only/) | [View Code](./06-My-Favourite-Wallpapers/AI-Enhanced/) |
 ## Development Approach
 
 | Component | Implementation |
